@@ -1,4 +1,4 @@
-const CACHE = 'hitster-v8';
+const CACHE = 'hitster-v9';
 const ASSETS = [
   './',
   './play.html',
